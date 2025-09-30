@@ -1,0 +1,220 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.coverage
+.cache
+.pytest_cache/
+.hypothesis/
+.coverage.*
+.pytest_cache/
+.tox/
+.nox/
+.cover
+htmlcov/
+.coveralls.yml
+.pyup.yml
+.dependabot/
+.mypy_cache/
+.dmypy.json
+dvmd-progress*
+.pyre/
+.pytype/
+cython_debug/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+.ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+log/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Security Network specific files
+# Temporary and generated files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Database
+*.db
+*.db-journal
+db.sqlite3
+db.sqlite3-journal
+
+# Config files (if they contain secrets)
+# Keep the template file but ignore the actual config
+config/config.yaml
+config/*.conf
+config/*.cfg
+!config/config.yaml.template  # Keep template file
+
+# SSL certificates (for development)
+certs/
+*.crt
+*.key
+*.pem
+!certs/README.md  # Keep documentation
+
+# Backup files
+*.bak
+*.backup
+*.old
+backup/
+
+# Network-related temp files
+*.pcap
+*.cap
+captures/
+
+# Testing
+.testmondata
+*.j2
+*.spec
+
+# Deployment
+*.tar.gz
+*.zip
+*.tar
+*.gz
+
+# Documentation builds
+docs/_build/
+*.html
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Secrets and sensitive files
+secrets/
+private.key
+private.pem
+*.secret
+*.gpg
+*.asc
+
+# OTA update temp files
+firmware/*.img
+firmware/*.tar
+ota/tmp/
+ota/temp/
+
+# Suricata specific
+suricata-*
+suricata.log
+fast.log
+eve.json
+
+# WireGuard specific
+*.private
+*.public
+wg*.conf
+
+# Prometheus/monitoring
+*.prom
+monitoring/data/
+
+# Development and build artifacts
+*.pyd
+*.pyo
+*.pyc
+*.py~
+*.orig
+*.rej
+
+# Nftables temporary files
+*.nft
+
+# System monitoring temp files
+system_monitor/*.tmp
+
+# User-specific files
+*.user
+*.sublime-project
+*.sublime-workspace
+
+# CI/CD
+.github/
+.gitlab/
+.circleci/
+.drone.yml
+.travis.yml
+.jenkinsfile
+.gitlab-ci.yml
+
+# Package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# Coverage
+coverage/
+.coveralls.yml
+
+# Jupyter Notebooks
+*.ipynb_checkpoints*
+
+# Local configuration overrides
+.local
+*.local
+
+# Development specific
+dev/
+develop/
+debug/
+debug.log
+
+# Security Network appliance specific paths to ignore (if they exist as local files)
+/etc/security_network/config.yaml
+/etc/suricata/
+/etc/wireguard/
+/var/log/security_network/
+/opt/security_network/firmware/

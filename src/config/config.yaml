@@ -1,0 +1,70 @@
+# Konfigurasi Utama Security Network
+version: "1.0"
+
+# Konfigurasi Jaringan
+network:
+  interfaces:
+    wan: "eth0"
+    lan: "eth1"
+  ip_forwarding: true
+  nat_enabled: true
+
+# Konfigurasi Firewall
+firewall:
+  enabled: true
+  default_policy: "drop"
+  allow_established: true
+  rules_file: "/etc/nftables.conf"
+  rate_limiting:
+    enabled: true
+    threshold: 100  # requests per second
+
+# Konfigurasi IDS/IPS
+ids:
+  engine: "suricata"
+  config_file: "/etc/suricata/suricata.yaml"
+  rules_update_interval: 3600  # seconds
+  alert_threshold: 5
+  log_level: "info"
+
+# Konfigurasi VPN
+vpn:
+  enabled: true
+  protocol: "wireguard"
+  config_dir: "/etc/wireguard"
+  port: 51280
+  allowed_ips: ["10.0.0.0/24"]
+
+# Konfigurasi Monitoring
+monitoring:
+  prometheus_enabled: true
+  prometheus_port: 9090
+  grafana_dashboard: true
+  log_retention_days: 30
+  metrics_interval: 30  # seconds
+
+# Konfigurasi OTA Update
+ota:
+  enabled: true
+  update_server: "https://updates.securitynetwork.io"
+  check_interval: 86400  # seconds (1 day)
+  signature_verification: true
+  backup_before_update: true
+
+# Konfigurasi Web UI
+web:
+  port: 8080
+  ssl_enabled: true
+  ssl_cert: "/etc/ssl/certs/security-network.crt"
+  ssl_key: "/etc/ssl/private/security-network.key"
+  session_timeout: 3600  # seconds
+  allowed_origins: ["https://localhost:8080"]
+
+# Konfigurasi Database
+database:
+  type: "postgresql"
+  host: "localhost"
+  port: 5432
+  name: "security_network"
+  user: "security_user"
+  ssl_mode: "require"
